@@ -7,7 +7,9 @@ After playing the user will also have the option to export the game to KML then 
 
 The server will then provide the game info that contains -
 1. Graph - a directed graph (AKA DGraph) build from vertexes (AKA NodeV) and edges (AKA Edge) each.  
-![image](https://user-images.githubusercontent.com/57361655/72683073-d8a30580-3adc-11ea-831e-022b8607e16d.png)
+
+![Hnet-image (1)](https://user-images.githubusercontent.com/57187365/72687363-b83b7100-3b05-11ea-8d82-a25f5a21c202.gif)
+
 
 2. Robots - the robots (in this game Gargamle) will have a speed path to walk and value that based on how many fruits they collected.
 
