@@ -1,5 +1,6 @@
 ### Kmlmaker:
 ![giphy](https://user-images.githubusercontent.com/57187365/72687786-22eeab80-3b0a-11ea-9a9c-0c1d8f3f1fbe.gif)
+
 This class is a singleton class that will manage and builds a KML file of the game objects.
 
 How does it work?
